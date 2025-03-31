@@ -1,0 +1,23 @@
+Welcome to my ionic thruster page!
+
+I'm pretty new to GitHub and decided to make an account to showcase the timeline and progression of my projects. This is the ion thruster! I recently got really into plasma physics and electric propulsion for spacecraft and satellites while studying, so I decided to make my own! 
+
+
+Here is my first circuit that I designed to showcase the full path until it gets to the electrodes. 
+![image](https://github.com/user-attachments/assets/34af1cfa-2126-499f-ac3d-1a07eb9d63c1)
+
+
+1 Week later (for parts arrival)...
+
+Preliminary testing of the 555 driver circuit looks good! It took me way longer than I'll admit to figure out I put the wrong capacitor in which is why my LED wasn't flashing.
+
+https://github.com/user-attachments/assets/c202d3bb-d96d-43f5-8927-7bf79a7e4c81
+
+Now, onto the flyback transformer! I spent a lot of time on this 3d model and redesigned it probably 5 times before I got to a look and feel that I liked for my secondary winding. Got a bunch of experience in OnShape!
+![image](https://github.com/user-attachments/assets/85f3ccfb-429b-49e0-8ae8-7fc210802203)
+The plan is to have 5 sections split up into roughly 500 turns per section. I have a variable power supply that I'm going to be testing out the range and results of different input voltages to see the lower limit that I can achieve a corona discharge. I did all my calculations at the top side of my power supply (30V DC) to try to aim for 30kV. 30V input x(2500/15)=5kV. I still haven't figured out how I'm going to coat it in epoxy yet. Once I finish winding it, I'll need some type of thin stiff plastic or something I can use to wrap around the coil so I can pour epoxy into it. More on that later. 
+
+
+Here is the image of the stand I plan to use. It's got about a 20-30 mm gap between electrodes depending on where I place the aluminum sheets I am going to cut up and roll to fit into the holes. 
+![image](https://github.com/user-attachments/assets/59f0836f-075c-4619-bf69-9cfaedd24fa5)
+
