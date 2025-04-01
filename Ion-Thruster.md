@@ -3,7 +3,7 @@ Welcome to my ionic thruster page!
 I'm pretty new to GitHub and decided to make an account to showcase the timeline and progression of my projects. This is the ion thruster! I recently got really into plasma physics and electric propulsion for spacecraft and satellites while studying, so I decided to make my own! 
 
 
-Here is my first circuit that I designed to showcase the full path until it gets to the electrodes. 
+Here is my first circuit that I designed to showcase the full path until it gets to the electrodes. I wanted to try and build/design everything totally from scratch to test my engineering capabilities. I am using a 555 timer to change the DC into a pulsed signal so it can dump its magnetic field and multiply across a flyback transformer. From there, it will go into a Cockcroft-Walton Multiplier to step up the output of the flyback transformer (~5kV hopefully), and double it each stage all the way up to 30kV. From there, we will create lightning ⚡. Using the F=1.44/((r1+2r2)C) formula, I picked a .01uF capacitor to try and aim for 75-80kHz depending on the potentiometer settings I figure out work the best.
 ![image](https://github.com/user-attachments/assets/34af1cfa-2126-499f-ac3d-1a07eb9d63c1)
 
 
@@ -15,9 +15,10 @@ https://github.com/user-attachments/assets/c202d3bb-d96d-43f5-8927-7bf79a7e4c81
 
 Now, onto the flyback transformer! I spent a lot of time on this 3d model and redesigned it probably 5 times before I got to a look and feel that I liked for my secondary winding. Got a bunch of experience in OnShape!
 ![image](https://github.com/user-attachments/assets/85f3ccfb-429b-49e0-8ae8-7fc210802203)
-The plan is to have 5 sections split up into roughly 500 turns per section. I have a variable power supply that I'm going to be testing out the range and results of different input voltages to see the lower limit that I can achieve a corona discharge. I did all my calculations at the top side of my power supply (30V DC) to try to aim for 30kV. 30V input x(2500/15)=5kV. I still haven't figured out how I'm going to coat it in epoxy yet. Once I finish winding it, I'll need some type of thin stiff plastic or something I can use to wrap around the coil so I can pour epoxy into it. More on that later. 
+The plan is to have 5 sections split up into roughly 500 turns per section. I have a variable power supply that I'm going to be testing out the range and results of different input voltages to see the lower limit that I can achieve a corona discharge. I did all my calculations at the top side of my power supply (30V DC) to try to aim for 30kV. 30V input x(2500 turns/15 turns)=5kV. I still haven't figured out how I'm going to coat it in epoxy yet. Once I finish winding it, I'll need some type of thin stiff plastic or something I can use to wrap around the coil so I can pour epoxy into it. More on that later. 
 
 
-Here is the image of the stand I plan to use. It's got about a 20-30 mm gap between electrodes depending on where I place the aluminum sheets I am going to cut up and roll to fit into the holes. 
+Here is an image of the stand I plan to use. It's got about a 20-30mm gap between electrodes depending on where I place the aluminum sheets I am going to cut up and roll to fit into the holes. 
+
 ![image](https://github.com/user-attachments/assets/59f0836f-075c-4619-bf69-9cfaedd24fa5)
 
